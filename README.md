@@ -2,9 +2,9 @@
 
 ![Header](assets/header.svg)
 
-**Full Stack PHP developer · Laravel · MySQL** — Santa Cruz de la Sierra, Bolivia 🇧🇴
+**Full Stack PHP developer · business systems in PHP · learning Laravel in public** — Santa Cruz de la Sierra, Bolivia 🇧🇴
 
-🟢 **Open to freelance projects with international clients and remote Laravel roles.**
+🟢 **Open to freelance business systems in PHP and to remote PHP/Laravel roles.**
 
 </div>
 
@@ -12,9 +12,9 @@
 
 ## 👋 Hi, I'm Andrés
 
-I build complete web systems, from the database to the UI: sales and inventory platforms, admin panels and REST backends in PHP/Laravel. I care about the details that fail silently in production: race conditions, permissions, tests that actually exercise the database.
+I build systems for businesses in PHP, from the database to the UI: sales, bookings and inventory. I care about the details that fail silently once real people use them: two cashiers selling at once, stock that doesn't add up, payments nobody can trace. I'm learning Laravel in public, with tests from day one, and I share the real bugs I find and what I learn on the business side.
 
-🇪🇸 _Soy Andrés, desarrollador Full Stack PHP (Laravel · MySQL). Construyo sistemas de ventas e inventario, paneles de administración y backends en PHP/Laravel. Disponible para proyectos freelance._
+🇪🇸 _Soy Andrés. Hago sistemas para negocios en PHP (ventas, reservas, inventario) y aprendo Laravel en público. Comparto los bugs reales que encuentro y lo que aprendo del código y de emprender._
 
 ```php
 <?php
@@ -24,23 +24,24 @@ namespace jandrescodes\Profile;
 class FullStackDeveloper
 {
     public string $name     = 'Andrés';
-    public string $role     = 'PHP FullStack Developer';
+    public string $role     = 'Full Stack PHP Developer';
     public string $degree   = 'Ingeniero de Sistemas';
     public string $location = 'Bolivia 🇧🇴';
     public string $org      = '@WorkTeam01';
 
     /** @var string[] */
     public array $currentFocus = [
-        'Laravel 12: Service Layer, Repository Pattern, Jobs y Queues',
+        'Sistemas para negocios en PHP: ventas, reservas, inventario',
+        'Laravel 12 en público: shopping-list y Laracasts',
         'Spec-Driven Development con Claude Code (sdd-toolkit)',
         'Testing con PHPUnit, Pest y Playwright',
-        'CI/CD con GitHub Actions',
     ];
 
     /** @var string[] */
     public array $values = [
         'Código limpio sobre código rápido',
         'Patrones de diseño como herramienta, no como religión',
+        'Entender el negocio antes de escribir la primera línea',
     ];
 }
 ```
@@ -53,14 +54,24 @@ class FullStackDeveloper
 <tr>
 <td width="33%" valign="top">
 
-### 🛒 [shopping-list](https://github.com/jandrescodes/shopping-list)
+### 🛒 [Sistema_de_Ventas_PHP](https://github.com/WorkTeam01/Sistema_de_Ventas_PHP)
 
-Family shopping-list PWA, no accounts needed. Laravel 12 REST API, Alpine.js, HTTP polling sync with per-field conflict resolution. Tested with Pest and Playwright; CI and deploy on GitHub Actions.
+POS + inventory for small businesses, in plain PHP 8. Granular RBAC, atomic transactions, stock that can't go negative, PDF invoices, rate limiting, audit log and PHPUnit 11.
+
+![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PHPUnit](https://img.shields.io/badge/PHPUnit_11-6C6EAA?style=flat)
+
+</td>
+<td width="33%" valign="top">
+
+### 🧾 [shopping-list](https://github.com/jandrescodes/shopping-list)
+
+My Laravel playground, built in public: a family shopping-list PWA with no accounts. Laravel 12 REST API, Alpine.js, polling sync with per-field conflict resolution. Pest, Playwright, CI and deploy on GitHub Actions.
 
 **[▶ Live demo](https://paleturquoise-llama-677683.hostingersite.com/)**
 
 ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Pest](https://img.shields.io/badge/Pest-F472B6?style=flat)
 
 </td>
@@ -72,29 +83,19 @@ The full Spec-Driven Development flow (8 phases, EARS notation) as a Claude Code
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-D97757?style=flat)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT_%2B_Apache--2.0-green?style=flat)
-
-</td>
-<td width="33%" valign="top">
-
-### 🌱 [agroscan](https://github.com/jandrescodes/agroscan)
-
-AI pest diagnosis for small farmers in Santa Cruz, Bolivia. Photo in, diagnosis out, adapted to the current weather. Laravel + Gemini Vision + Open-Meteo. Built for the **Build With AI 2026** hackathon (GDG Santa Cruz).
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_Vision-4285F4?style=flat&logo=google&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 </td>
 </tr>
 </table>
 
-**Also, in plain PHP (no framework):**
+**More business systems, in plain PHP (no framework):**
 
-- 🏗️ [php-mvc-admin-starter](https://github.com/jandrescodes/php-mvc-admin-starter): production-ready admin panel (AdminLTE 4) with auth, granular RBAC, email invitations, audit log, dark mode.
-- 🛒 [Sistema_de_Ventas_PHP](https://github.com/WorkTeam01/Sistema_de_Ventas_PHP): POS + inventory with RBAC, atomic transactions, PDF invoices and PHPUnit 11.
 - 🏨 [HotelFlow](https://github.com/WorkTeam01/HotelFlow): hotel management (reception, rooms, services, sales, inventory) with a ledger-style guest folio.
+- 🧮 [FlowPOS](https://github.com/WorkTeam01/FlowPOS): open source POS in PHP and MariaDB with sales, purchases, inventory and role-based access.
+- 🏗️ [php-mvc-admin-starter](https://github.com/jandrescodes/php-mvc-admin-starter): admin panel starter (AdminLTE 4) with auth, granular RBAC, email invitations, audit log, dark mode.
 - 🔐 [Encriptacion_PHP](https://github.com/jandrescodes/Encriptacion_PHP): custom-MVC auth system with account lockout, remember-me, password recovery and CI.
+
+**Tools I use to build them:** 🪄 [baton-kit](https://github.com/jandrescodes/baton-kit), a Claude Code method: plan with a strong model, implement with a balanced one, read with a fast one, and nothing is "done" until something ran.
 
 > 🏢 **[@WorkTeam01](https://github.com/WorkTeam01)** is the organization where I lead open source and business-oriented projects. Some work is private for client confidentiality.
 
@@ -129,7 +130,8 @@ AI pest diagnosis for small farmers in Santa Cruz, Bolivia. Photo in, diagnosis 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jandresml-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jandresml/)
 [![X](https://img.shields.io/badge/X-@jandrescodes-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jandrescodes)
-[![Blog](https://img.shields.io/badge/Blog-De_PHP_puro_a_Laravel-777BB4?style=for-the-badge&logo=wordpress&logoColor=white)](https://cyan-lobster-814091.hostingersite.com/)
+[![Threads](https://img.shields.io/badge/Threads-@jandres.codes-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@jandres.codes)
+[![Blog](https://img.shields.io/badge/Blog-jandres.codes-777BB4?style=for-the-badge&logo=wordpress&logoColor=white)](https://cyan-lobster-814091.hostingersite.com/)
 [![Org](https://img.shields.io/badge/Org-WorkTeam01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WorkTeam01)
 [![Email](https://img.shields.io/badge/Email-jandrespb4@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jandrespb4@gmail.com)
 
