@@ -2,9 +2,11 @@
 
 ![Header](assets/header.svg)
 
-**Full Stack PHP developer · business systems in PHP · learning Laravel in public** — Santa Cruz de la Sierra, Bolivia 🇧🇴
+**Full Stack PHP developer · business systems in PHP · learning Laravel in public**
 
 🟢 **Open to freelance business systems in PHP and to remote PHP/Laravel roles.**
+
+**What I can build for you:** sales, booking and inventory systems · admin panels with roles and permissions
 
 </div>
 
@@ -26,13 +28,12 @@ class FullStackDeveloper
     public string $name     = 'Andrés';
     public string $role     = 'Full Stack PHP Developer';
     public string $degree   = 'Ingeniero de Sistemas';
-    public string $location = 'Bolivia 🇧🇴';
     public string $org      = '@WorkTeam01';
 
     /** @var string[] */
     public array $currentFocus = [
         'Sistemas para negocios en PHP: ventas, reservas, inventario',
-        'Laravel 12 en público: shopping-list y Laracasts',
+        'Laravel 12 en público: anotala y Laracasts',
         'Spec-Driven Development con Claude Code (sdd-toolkit)',
         'Testing con PHPUnit, Pest y Playwright',
     ];
@@ -56,6 +57,8 @@ class FullStackDeveloper
 
 ### 🛒 [Sistema_de_Ventas_PHP](https://github.com/WorkTeam01/Sistema_de_Ventas_PHP)
 
+<a href="https://github.com/WorkTeam01/Sistema_de_Ventas_PHP"><img src="https://raw.githubusercontent.com/WorkTeam01/Sistema_de_Ventas_PHP/master/docs/screenshots/screenshot-pos.png" alt="Sales list in the POS system"></a>
+
 POS + inventory for small businesses, in plain PHP 8. Granular RBAC, atomic transactions, stock that can't go negative, PDF invoices, rate limiting, audit log and PHPUnit 11.
 
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat&logo=php&logoColor=white)
@@ -65,9 +68,11 @@ POS + inventory for small businesses, in plain PHP 8. Granular RBAC, atomic tran
 </td>
 <td width="33%" valign="top">
 
-### 🧾 [shopping-list](https://github.com/jandrescodes/shopping-list)
+### 🧾 [anotala](https://github.com/jandrescodes/anotala)
 
-My Laravel playground, built in public: a family shopping-list PWA with no accounts. Laravel 12 REST API, Alpine.js, polling sync with per-field conflict resolution. Pest, Playwright, CI and deploy on GitHub Actions.
+<a href="https://paleturquoise-llama-677683.hostingersite.com/"><img src="assets/anotala.png" alt="Shared shopping list in anotala"></a>
+
+My Laravel playground, built in public: a shared-lists PWA (shopping, tasks, trips) with no accounts. Laravel 12 REST API, Alpine.js, polling sync with per-field conflict resolution. Pest, Playwright, CI and deploy on GitHub Actions.
 
 **[▶ Live demo](https://paleturquoise-llama-677683.hostingersite.com/)**
 
@@ -79,7 +84,9 @@ My Laravel playground, built in public: a family shopping-list PWA with no accou
 
 ### 🧭 [sdd-toolkit](https://github.com/jandrescodes/sdd-toolkit)
 
-The full Spec-Driven Development flow (8 phases, EARS notation) as a Claude Code plugin and opencode skills. Versioned, with its own quality gate. Built with its own flow.
+<a href="https://github.com/jandrescodes/sdd-toolkit"><img src="https://raw.githubusercontent.com/jandrescodes/sdd-toolkit/main/assets/demo.gif" alt="sdd-toolkit terminal demo"></a>
+
+The full Spec-Driven Development flow (8 phases, EARS notation) as a Claude Code and Copilot CLI plugin and opencode skills. Versioned, with its own quality gate. Built with its own flow.
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-D97757?style=flat)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
@@ -145,6 +152,6 @@ The full Spec-Driven Development flow (8 phases, EARS notation) as a Claude Code
 
 ![Footer](assets/footer.svg)
 
-**"El código limpio siempre parece que fue escrito por alguien a quien le importa."** – Robert C. Martin
+**"Clean code always looks like it was written by someone who cares."** – Robert C. Martin
 
 </div>
